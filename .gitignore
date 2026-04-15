@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Build / training artifacts
+lightning_logs/
+.dtm_cache_*.npy
+
+# Editor / OS
+.DS_Store
+._*
+.idea/
+.vscode/
+
+Whole\ project/
+scene.las
+texture.png
+trees/NC_State_Trees.las
+trees/NC_State_Trees.copc.laz*
+trees/NC_State_Trees_dsm.tif
+trees/NC_State_Trees_dsm.tif.aux.xml
+trees/NC_State_Trees_dsm.tfw
+trees/NC_State_Trees_dtm.tfw
+trees/NC_State_Trees-F*_trajectory.txt
+
+export/
+export.tar.gz
